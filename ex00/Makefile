@@ -1,8 +1,13 @@
-NAME =
+NAME = polymorphism
 
 #ingredients 
 
-SRCS =	main.cpp 
+SRCS =	main.cpp \
+		Animal.cpp \
+		Dog.cpp \
+		Cat.cpp \
+		WrongAnimal.cpp \
+		WrongCat.cpp
 CPP = c++
 CPPFLAGS = -Wall -Wextra -Werror -std=c++98 -Wpedantic -MP -MMD
 ODIR = obj/
@@ -12,7 +17,6 @@ DEPS = $(OBJS:.o=.d)
 #utensils
 
 RM = rm -f
-MAKEFLAGS = --no-print-directory
 DIR_DUP = mkdir -p $(@D)
 
 #recipe

@@ -12,7 +12,6 @@ DEPS = $(OBJS:.o=.d)
 #utensils
 
 RM = rm -f
-MAKEFLAGS = --no-print-directory
 DIR_DUP = mkdir -p $(@D)
 
 #recipe
