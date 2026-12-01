@@ -1,7 +1,7 @@
 #ifndef ANIMAL_HPP
 # define ANIMAL_HPP
 # ifndef VERBOSE
-#  define VERBOSE 0
+#  define VERBOSE 1
 # endif // VERBOSE
 
 # include <string>

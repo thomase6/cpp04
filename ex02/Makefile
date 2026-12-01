@@ -36,7 +36,7 @@ fclean:	clean
 
 re: fclean all
 
-debug: CPPFLAGS += -g -DVERBOSE=1
+debug: CPPFLAGS += -g -DVERBOSE=0
 debug: re
 
 .PHONY: all clean fclean re debug

@@ -3,7 +3,7 @@
 
 WrongCat::WrongCat() : WrongAnimal()
 {
-	type = "WrongCat";
+	type = "Cat";
 	if (VERBOSE)
 		std::cout << "WrongCat constructor called\n";
 }
@@ -31,5 +31,5 @@ WrongCat &WrongCat::operator=(const WrongCat &other)
 
 void WrongCat::makeSound() const
 {
-	std::cout << "WrongCat: Meow!\n";
+	std::cout << "Meow!\n";
 }

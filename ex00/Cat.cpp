@@ -31,5 +31,5 @@ Cat &Cat::operator=(const Cat &other)
 
 void Cat::makeSound() const
 {
-	std::cout << "Cat: Meow!\n";
+	std::cout << "Meow!\n";
 }

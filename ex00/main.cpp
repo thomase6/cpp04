@@ -4,17 +4,135 @@
 # include "WrongAnimal.hpp"
 # include "WrongCat.hpp"
 # include <iostream>
+# include <string>
+
+static void introduce(const Animal &a)
+{
+	std::cout << a.getType() << " ";
+	a.makeSound();
+}
 
 int main()
 {
-const WrongAnimal* meta = new WrongAnimal();
-const Animal* j = new Dog();
-const WrongAnimal* i = new WrongCat();
-std::cout << j->getType() << " " << std::endl;
-std::cout << i->getType() << " " << std::endl;
-i->makeSound(); //will output the cat sound!
-j->makeSound();
-meta->makeSound();
+	{
+		std::cout << "=============== Test 1 ===============\n";
+		const Animal *d = new Dog();
+		const Animal *c = new Cat();
 
-return 0;
+		std::cout << "d is a: " << d->getType() << "\n";
+		std::cout << "c is a: " << c->getType() << "\n";
+		d->makeSound();
+		c->makeSound();
+		delete d;
+		delete c;
+	}
+	std::cout << "=============== End of Test 1 ===============\n";
+	{
+		std::cout << "=============== Test 2 ===============\n";
+		Animal a;
+
+		std::cout << "a is a: " << a.getType() << "\n";
+		a.makeSound();
+	}
+	std::cout << "=============== End of Test 2 ===============\n";
+	{
+		std::cout << "=============== Test 3 ===============\n";
+		WrongAnimal *a = new WrongCat();
+
+		std::cout << "a is a: " << a->getType() << "\n";
+		a->makeSound();
+		delete a;
+	}
+	std::cout << "=============== End of Test 3 ===============\n";
+	{
+		std::cout << "=============== Test 4 ===============\n";
+		WrongCat a;
+
+		std::cout << "a is a: " << a.getType() << "\n";
+		a.makeSound();
+	}
+	std::cout << "=============== End of Test 4 ===============\n";
+	{
+		std::cout << "=============== Test 5 ===============\n";
+		Dog a;
+		Dog b(a);
+
+		std::cout << "a is a: " << a.getType() << "\n";
+		std::cout << "b is a: " << b.getType() << "\n";
+		a.makeSound();
+		b.makeSound();
+	}
+	std::cout << "=============== End of Test 5 ===============\n";
+	{
+		std::cout << "=============== Test 6 ===============\n";
+		Animal base;
+		Dog d;
+
+		base = d;
+
+		std::cout << "base is a: " << base.getType() << "\n";
+		std::cout << "d is a: " << d.getType() << "\n";
+		base.makeSound();
+		d.makeSound();
+	}
+	std::cout << "=============== End of Test 6 ===============\n";
+	{
+		std::cout << "=============== Test 7 ===============\n";
+		Cat a;
+		Cat b(a);
+
+		std::cout << "a is a: " << a.getType() << "\n";
+		std::cout << "b is a: " << b.getType() << "\n";
+		a.makeSound();
+		b.makeSound();
+	}
+	std::cout << "=============== End of Test 7 ===============\n";
+	{
+		std::cout << "=============== Test 8 ===============\n";
+		Animal base;
+		Cat c;
+
+		base = c;
+
+		std::cout << "base is a: " << base.getType() << "\n";
+		std::cout << "c is a: " << c.getType() << "\n";
+		base.makeSound();
+		c.makeSound();
+	}
+	std::cout << "=============== End of Test 8 ===============\n";
+	{
+		std::cout << "=============== Test 9 ===============\n";
+		Animal *p[4];
+		
+		for (int i = 0; i < 4; i++)
+		{
+			if (i < 2)
+				p[i] = new Dog();
+			else 
+				p[i] = new Cat();
+		}
+
+		for (int i = 0; i < 4; i++)
+		{
+			std::cout << p[i]->getType() << " ";
+			p[i]->makeSound();
+		}
+		for (int i = 0; i < 4; i++)
+			delete p[i];
+	}
+	std::cout << "=============== End of Test 9 ===============\n";
+	{
+		std::cout << "=============== Test 10 ===============\n";
+		Cat c;
+		Dog d;
+		Animal *p = new Dog();
+
+		introduce(c);
+		introduce(d);
+		introduce(*p);
+		delete p;
+	}
+	std::cout << "=============== End of Test 10 ===============\n";
+
+	return 0;
 }

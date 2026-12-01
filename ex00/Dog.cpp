@@ -31,5 +31,5 @@ Dog &Dog::operator=(const Dog &other)
 
 void Dog::makeSound() const
 {
-	std::cout << "Dog: Woof!\n";
+	std::cout << "Woof!\n";
 }
