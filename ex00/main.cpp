@@ -46,10 +46,10 @@ int main()
 	std::cout << "=============== End of Test 3 ===============\n";
 	{
 		std::cout << "=============== Test 4 ===============\n";
-		WrongCat a;
+		WrongCat c;
 
-		std::cout << "a is a: " << a.getType() << "\n";
-		a.makeSound();
+		std::cout << "c is a: " << c.getType() << "\n";
+		c.makeSound();
 	}
 	std::cout << "=============== End of Test 4 ===============\n";
 	{
@@ -65,14 +65,14 @@ int main()
 	std::cout << "=============== End of Test 5 ===============\n";
 	{
 		std::cout << "=============== Test 6 ===============\n";
-		Animal base;
+		Animal a;
 		Dog d;
 
-		base = d;
+		a = d;
 
-		std::cout << "base is a: " << base.getType() << "\n";
+		std::cout << "a is a: " << a.getType() << "\n";
 		std::cout << "d is a: " << d.getType() << "\n";
-		base.makeSound();
+		a.makeSound();
 		d.makeSound();
 	}
 	std::cout << "=============== End of Test 6 ===============\n";
@@ -89,14 +89,14 @@ int main()
 	std::cout << "=============== End of Test 7 ===============\n";
 	{
 		std::cout << "=============== Test 8 ===============\n";
-		Animal base;
+		Animal a;
 		Cat c;
 
-		base = c;
+		a = c;
 
-		std::cout << "base is a: " << base.getType() << "\n";
+		std::cout << "a is a: " << a.getType() << "\n";
 		std::cout << "c is a: " << c.getType() << "\n";
-		base.makeSound();
+		a.makeSound();
 		c.makeSound();
 	}
 	std::cout << "=============== End of Test 8 ===============\n";

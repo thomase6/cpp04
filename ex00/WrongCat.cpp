@@ -3,7 +3,7 @@
 
 WrongCat::WrongCat() : WrongAnimal()
 {
-	type = "Cat";
+	type = "WrongCat";
 	if (VERBOSE)
 		std::cout << "WrongCat constructor called\n";
 }

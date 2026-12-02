@@ -1,7 +1,7 @@
 # include "WrongAnimal.hpp"
 # include <iostream>
 
-WrongAnimal::WrongAnimal() : type("Base")
+WrongAnimal::WrongAnimal() : type("WrongAnimal")
 {
 	if (VERBOSE)
 		std::cout << "WrongAnimal constructor called\n";

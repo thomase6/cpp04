@@ -1,7 +1,7 @@
 # include "Animal.hpp"
 # include <iostream>
 
-Animal::Animal() : type("Base")
+Animal::Animal() : type("Animal")
 {
 	if (VERBOSE)
 		std::cout << "Animal constructor called\n";
