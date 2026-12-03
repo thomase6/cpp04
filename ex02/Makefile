@@ -1,8 +1,14 @@
-NAME =
+NAME = abstract
 
 #ingredients 
 
-SRCS =	main.cpp 
+SRCS =	main.cpp \
+		Animal.cpp \
+		Dog.cpp \
+		Cat.cpp \
+		WrongAnimal.cpp \
+		WrongCat.cpp \
+		Brain.cpp
 CPP = c++
 CPPFLAGS = -Wall -Wextra -Werror -std=c++98 -Wpedantic -MP -MMD
 ODIR = obj/
