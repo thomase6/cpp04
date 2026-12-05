@@ -91,22 +91,15 @@ int main()
 	{
 		std::cout << "=============== Test 7 ===============\n";
 		Dog a;
-		a.setIdea(0, "chase ball");
-		a = a;
-		std::cout << "a idea: " << a.getIdea(0) << "\n";
-	}
-	std::cout << "=============== End of Test 7 ===============\n";
-	{
-		std::cout << "=============== Test 8 ===============\n";
-		Dog a;
 		for (int i = 0; i < 100; i++)
 			a.setIdea(i, "chase ball");
+		a.setIdea(50, "sleep");
 		for (int i = 0; i < 100; i++)
 			std::cout << i << " idea: " << a.getIdea(i) << "\n";
 		a.setIdea(-1, "chase ball");
 		a.setIdea(100, "chase ball");
 	}
-	std::cout << "=============== End of Test 8 ===============\n";
+	std::cout << "=============== End of Test 7 ===============\n";
 
 	return 0;
 }

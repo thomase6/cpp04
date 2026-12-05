@@ -133,6 +133,25 @@ int main()
 		delete p;
 	}
 	std::cout << "=============== End of Test 10 ===============\n";
-
+	{
+		std::cout << "=============== Test 11 ===============\n";
+		Dog a;
+		for (int i = 0; i < 4; i++)
+			a.setIdea(i, "chase ball");
+		a.setIdea(3, "sleep");
+		for (int i = 0; i < 4; i++)
+			std::cout << i << " idea: " << a.getIdea(i) << "\n";
+	}
+	std::cout << "=============== End of Test 11 ===============\n";
+	{
+		std::cout << "=============== Test 12 ===============\n";
+		Dog a;
+		for (int i = 0; i < 4; i++)
+			a.setIdea(i, "chase ball");
+		a.setIdea(3, "sleep");
+		for (int i = 0; i < 4; i++)
+			std::cout << i << " idea: " << a.getIdea(i) << "\n";
+	}
+	std::cout << "=============== End of Test 12 ===============\n";
 	return 0;
 }

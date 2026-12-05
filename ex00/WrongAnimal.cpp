@@ -30,7 +30,7 @@ WrongAnimal &WrongAnimal::operator=(const WrongAnimal &other)
 
 void WrongAnimal::makeSound() const
 {
-	std::cout << "*unholy sound*\n";
+	std::cout << "*unholy animal sound*\n";
 }
 
 std::string WrongAnimal::getType() const
